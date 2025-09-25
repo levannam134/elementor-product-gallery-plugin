@@ -1,0 +1,100 @@
+/*
+Theme Name: Child Theme
+Template: twentytwentyfive
+Author: Nam Le
+Description: This is custom theme child based on Twenty Twenty-Five.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: childtheme
+Tags: childtheme, child-theme, twentytwentyfive
+*/
+
+
+@import "tailwindcss";
+
+@theme {
+    /* Typography */
+    --text-base: 16px;
+
+    /* Colors */
+    --color-primary: #1C39AB;
+    --color-secondary: #3072F3;
+    --color-tertiary: #1C2430;
+    --color-foreground: #F3F9F9;
+}
+
+
+body {
+    @apply text-base bg-gray-300;
+}
+
+main {
+    @apply min-h-screen;
+}
+
+main .entry-content {
+    @apply px-0;
+}
+
+main .entry-content [data-elementor-type="wp-page"] {
+    @apply !max-w-full;
+}
+
+
+/* Typography */
+.heading-lv-1 {
+    @apply text-4xl font-bold leading-[54px];
+}
+
+.heading-lv-2 {
+    @apply text-3xl font-bold leading-[36px];
+}
+
+.heading-lv-3 {
+    @apply text-xl font-bold leading-[30px];
+}
+
+.heading-lv-4 {
+    @apply text-lg font-bold leading-[26px];
+}
+
+.heading-lv-5 {
+    @apply text-base font-normal leading-[24px];
+}
+
+.heading-lv-6 {
+    @apply text-sm font-normal leading-[16px];
+}
+
+a {
+    @apply no-underline;
+}
+
+
+/* Custom Nav */
+.main-nav-active {
+    @apply translate-x-0;
+}
+
+.hamburger-active {
+    @apply [&_span]:nth-[2]:opacity-0 [&_span]:nth-[1]:rotate-45 [&_span]:nth-[1]:translate-y-[4px] [&_span]:nth-[3]:-rotate-45 [&_span]:nth-[3]:-translate-y-[4px];
+}
+
+/* Buttons */
+.custom-btn {
+    @apply inline-block bg-white text-secondary border-white border-[2px] py-2 px-4 rounded-[32px] font-medium transition-all duration-500 ease-in-out hover:bg-transparent hover:text-white;
+}
+
+.is-loading {
+    @apply pointer-events-none opacity-60;
+}
+
+/* Swiper */
+.swiper {
+    @apply w-full h-full;
+}
+
+.mySwiper .swiper-slide-thumb-active {
+    @apply opacity-100;
+}

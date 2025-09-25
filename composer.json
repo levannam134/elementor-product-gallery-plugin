@@ -1,0 +1,8 @@
+{
+    "name": "nam/childtheme",
+    "autoload": {
+        "psr-4": {
+            "Nam\\CustomTheme\\": "src/"
+        }
+    }
+}
